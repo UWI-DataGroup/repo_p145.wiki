@@ -2,6 +2,7 @@
 ### Project p145 (Streetscapes). Algorithm repository 
 
 In this report we document the work for an investigation of the built environment and walkability at three levels (macroscale, microscale and individual) at their interrelationships with chronic disease outcomes in Barbados. It is hoped that this work will form the basis of the development of a toolkit for applications in other islands in the Eastern Caribbean region. Data will be collected from a variety of sources for each level. A description of each level can be seen below.
+
 |Project Level|Description|
 |---|---|
 |`Macroscale Characterization`|This will be a representation of spatially mapped full enumeration of Barbados of the Walkability/Built Environment.|
