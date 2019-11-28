@@ -16,5 +16,5 @@ For details of each Stata algorithm sub-repository, see Table 2 below:
 
 |Level|Sub-Repository|Description|
 |---|---|---|
-|`Macroscale Characterization`|`BSS_SES`|This repository contains the algorithms for computation of a socioeconomic index by enumeration district for Barbados. See [SES wiki](https://github.com/UWI-DataGroup/repo_p145/wiki/SES-Index-Computation)|
+|`Macroscale Characterization`|`BSS_SES`|This repository contains the algorithms for computation of a socioeconomic index by enumeration district for Barbados. See [SES wiki](https://github.com/UWI-DataGroup/repo_p145/wiki/SES-Index-Computation) for more details|
 |`Microscale Characterization`|`MAPS_Pilot`|This repository contains the algorithms for the analysis of the Microscale Audit of Pedestrian Streetscapes (MAPS) of the United Nations Historic Heritage site of Bridgetown and the Garrison, Barbados.|
