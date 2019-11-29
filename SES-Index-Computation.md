@@ -15,3 +15,4 @@ For details of each Stata algorithm in this project, see the Table below:
 |`SES_BSS_ED_004.do`|Data analysis: Correlations and PCA analysis. Sensitivity analysis also presented considering different methods for component retention and variable model combinations|
 |`SES_BSS_ED_005.do`|Multiple Imputation and LASSO regression models. Multiple imputation will be conducted using chained regression equations. LASSO regression will be used as an alternative to PCA for variable selection in the computation of the SES Index by ED|
 |`SES_BSS_ED_006` `SES_BSS_ED_007`|Sensitivity analysis using different LASSO regression models using methods such as cross-validation; minimum BIC and selection adaptive. Along with these analyses principle component analysis along with ranking of scores will be conducted. Final model utilized will be used to produce SES maps for Barbabdos.|
+|`SES_BSS_ED_008`|Variable Selection models for Principle Component Analysis.|
