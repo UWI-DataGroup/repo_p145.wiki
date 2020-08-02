@@ -7,8 +7,8 @@ A description of each level can be seen below:
 
 |Project Level|Description|
 |---|---|
-|`Macroscale Characterization`|This will be a representation of spatially mapped full enumeration of Barbados of the Walkability/Built Environment.|
-|`Microscale Characterization`|This will be a representation of the microscale features in selected enumeration districts of features supporting or prevention physical activity.|
+|`National level (Macroscale) Characterization`|This will be a representation of spatially mapped full enumeration of Barbados of the Walkability/Built Environment.|
+|`Community/Neighbourhood (Microscale) Characterization`|This will be a representation of the microscale features in selected enumeration districts of features supporting or prevention physical activity.|
 |`Individual Characterization`|This will be a representation of the objective walking behaviours of residents of Barbados in relation to macroscale and microscale walkability features.|
 
 
@@ -17,5 +17,5 @@ For details of each Stata algorithm sub-repository, see Table 2 below:
 |Level|Sub-Repository|Description|
 |---|---|---|
 |`Macroscale Characterization`|`BSS_SES`|This repository contains the algorithms for computation of a socioeconomic index by enumeration district for Barbados. See [SES wiki](https://github.com/UWI-DataGroup/repo_p145/wiki/SES-Index-Computation) for more details|
-|`Macroscale Characterization`|`Gren_Walk`|This repository contains the algorithms for computation of a walkability index by enumeration district for Grenada. See [Gren Walk wiki](https://github.com/UWI-DataGroup/repo_p145/wiki/Grenada-Walkability-Index-Computation) for more details|
+|`Macroscale Characterization`|`Gren_Walk`| & `|`Barbados_Walk`|This repository contains the algorithms for computation of a walkability index by enumeration district for Grenada. See [Gren Walk wiki](https://github.com/UWI-DataGroup/repo_p145/wiki/Grenada-Walkability-Index-Computation) for more details|
 |`Microscale Characterization`|`MAPS_Pilot`|This repository contains the algorithms for the analysis of the Microscale Audit of Pedestrian Streetscapes (MAPS) of the United Nations Historic Heritage site of Bridgetown and the Garrison, Barbados.|
